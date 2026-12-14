@@ -1,0 +1,10 @@
+{
+  "name": "Dice & Dominate",
+  "description": "A live 6-tile territory battle turning household chores into an AI-verified multiplayer board game.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
