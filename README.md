@@ -2,6 +2,8 @@
 
 A multiplayer territory-board game where players roll dice, complete challenges, vote on teammates, and compete for the leaderboard.
 
+https://dice-and-dominance.onrender.com/
+
 ## Features
 
 - Create or join a game room
